@@ -1,0 +1,13 @@
+<<<<<<< HEAD
+Django
+gunicorn
+whitenoise
+
+
+
+
+=======
+Django
+gunicorn
+whitenoise
+>>>>>>> 902d5f2 (update)
